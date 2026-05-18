@@ -1,0 +1,23 @@
+[project]
+name = "yieldcurvepro-api-examples"
+version = "0.1.0"
+description = "Examples and studies using the YieldCurvePro API"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "requests>=2.32.0",
+  "pandas>=2.2.0",
+  "python-dotenv>=1.0.0",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.5.0",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
